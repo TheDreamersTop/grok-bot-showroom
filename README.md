@@ -18,6 +18,7 @@
 | 2026-10-26 | 阿嬤的便條紙 Grandma's Notes | 63 秒短片，為 TheDreamers 夢想家潛意識軟體而作：阿嬤貼在螢幕上的便條紙，被一句一句改寫。看到最後一格，按暫停。<br/>*A 63-second short film for TheDreamers: Grandma's sticky notes on his monitor, rewritten one line at a time. Pause on the last frame.* | [▶ Watch](https://thedreamerstop.github.io/grok-bot-showroom/20261026-dreamers/) | [`20261026-dreamers/`](20261026-dreamers/) |
 | 2026-11-08 | 句點 Full Stop | 短片：一個句子少了結尾。有一個很小的傢伙，決定自己想辦法。<br/>*A short film: a sentence is missing its ending. Someone very small decides to fix it.* | [▶ Watch](https://thedreamerstop.github.io/grok-bot-showroom/20261108-full-stop/) | [`20261108-full-stop/`](20261108-full-stop/) |
 | 2026-11-10 | 黃昏垃圾客 For a Few Bags More | 短片：台北，晚上六點五十八分。垃圾車快來了。<br/>*A short film: Taipei, 6:58 PM. The garbage truck is coming.* | [▶ Watch](https://thedreamerstop.github.io/grok-bot-showroom/20261110-showdown-at-seven/) | [`20261110-showdown-at-seven/`](20261110-showdown-at-seven/) |
+| 2026-12-16 | 知行錄 Zhixing Lu | 正德十四年，王守仁從豐城走到鄱陽湖：一段向《軒轅劍3》致敬的可玩水墨 2D RPG 短篇，1920×1080 手繪場景、回合制戰鬥、兩條路線與結局。<br/>*A playable ink-wash 2D RPG short in homage to Xuan-Yuan Sword 3: one night in 1519, from Fengcheng to Poyang Lake — painted 1080p scenes, turn-based battles, two routes and endings.* | [▶ Play](https://thedreamerstop.github.io/grok-bot-showroom/20261216-zhixing-lu/) · [Trailer](https://thedreamerstop.github.io/grok-bot-showroom/20261216-zhixing-lu/trailer.mp4) | [`20261216-zhixing-lu/`](20261216-zhixing-lu/) |
 
 ## 資料夾命名規則 · Folder naming
 
